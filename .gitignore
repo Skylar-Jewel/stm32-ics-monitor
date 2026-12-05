@@ -1,0 +1,31 @@
+# Build output
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.map
+*.list
+*.su
+*.cyclo
+*.bin
+*.hex
+
+# CubeIDE workspace metadata (not source)
+.metadata/
+.settings/
+RemoteSystemsTempFiles/
+
+# Secrets (HMAC key, added in a later step)
+**/secrets.h
+
+# Python / host tests
+__pycache__/
+*.pyc
+.venv/
+tests/build/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
