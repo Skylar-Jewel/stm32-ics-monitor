@@ -53,13 +53,13 @@ void MX_GPIO_Init(void)
   /*Configure GPIO pin : SIG_HIGH_FLOAT_Pin */
   GPIO_InitStruct.Pin = SIG_HIGH_FLOAT_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
-  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  GPIO_InitStruct.Pull = GPIO_PULLUP;
   HAL_GPIO_Init(SIG_HIGH_FLOAT_GPIO_Port, &GPIO_InitStruct);
 
   /*Configure GPIO pins : SIG_LOW_FLOAT_Pin SIG_PUMP_Pin SIG_DRAIN_VALVE_Pin */
   GPIO_InitStruct.Pin = SIG_LOW_FLOAT_Pin|SIG_PUMP_Pin|SIG_DRAIN_VALVE_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
-  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  GPIO_InitStruct.Pull = GPIO_PULLUP;
   HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
 
 }

@@ -26,8 +26,8 @@
 #define RULE_R1_DWELL_MS         1000u   /* H without L this long = impossible  */
 #define RULE_R2_GRACE_MS         3000u   /* pump ON while H, beyond this = alert */
 #define RULE_R3_GRACE_MS         3000u   /* valve OPEN while !L, beyond this     */
-#define RULE_R4_PUMP_MAX_MS    120000u   /* pump on longer than this             */
-#define RULE_R4_VALVE_MAX_MS   120000u   /* valve open longer than this          */
+#define RULE_R4_PUMP_MAX_MS    300000u   /* pump on longer than this             */
+#define RULE_R4_VALVE_MAX_MS   60000u   /* valve open longer than this          */
 #define RULE_R5_EDGES                6u  /* this many edges ...                  */
 #define RULE_R5_WINDOW_MS       10000u   /* ... within this window = chatter     */
 
